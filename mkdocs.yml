@@ -1,6 +1,6 @@
 site_name: DevOps Operations Handbook
 site_description: Учебная документация по проверке и публикации изменений
-site_author: "Владимир Науменко"
+site_author: "vovalook"
 repo_name: vovalook/devops-docs
 repo_url: https://github.com/vovalook/devops-docs
 theme:
